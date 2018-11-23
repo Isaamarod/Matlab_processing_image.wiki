@@ -33,6 +33,7 @@ Add this function : [initfcm.m](https://stackoverflow.com/questions/21083197/how
 Important code observations: 
 **m_color.m --> Number of clusters are relevant. For example:**
  * cluster=9
+![fuzzy_cluster9_colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48944691-141d6080-ef28-11e8-97fb-0b057054603a.jpg)
  * cluster=8
  * cluster=7
  * cluster=5

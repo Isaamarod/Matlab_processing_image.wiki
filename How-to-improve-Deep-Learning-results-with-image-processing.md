@@ -38,8 +38,8 @@ Important code observations:
 ![fuzzy_cluster8_colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48944774-6494be00-ef28-11e8-92c5-8dd23392c44e.jpg)
  * cluster=7
 ![fuzzy_cluster7_colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48944957-f1d81280-ef28-11e8-9ad3-b829ce6e9534.jpg)
-
  * cluster=5
+![fuzzy_cluster5_colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48945086-5dba7b00-ef29-11e8-8ffb-03155f00f799.jpg)
  * cluster=2
 
 

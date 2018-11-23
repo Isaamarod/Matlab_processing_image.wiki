@@ -29,3 +29,13 @@ Repository: [Fuzzy c-means](https://es.mathworks.com/matlabcentral/fileexchange/
 
 Install License Image Processing Toolbox
 Add this function : [initfcm.m](https://stackoverflow.com/questions/21083197/how-to-generate-fixed-cluster-of-fuzzy-c-mean-in-matlab)
+
+Important code observations: 
+**m_color.m --> Number of clusters are relevant. For example:**
+ * cluster=9
+ * cluster=8
+ * cluster=7
+ * cluster=5
+ * cluster=2
+
+

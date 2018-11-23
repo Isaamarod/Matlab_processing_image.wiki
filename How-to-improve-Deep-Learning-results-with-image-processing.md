@@ -17,8 +17,9 @@ It's important because in some functions in matlab you'll have to convert your i
 
 
 ##Dependencies for code in general add to your path
-### Download *export_fig.m* : [export_fig Github repository](https://github.com/altmany/export_fig)
+### Download *export_fig.m* : [export_fig.m](https://github.com/altmany/export_fig)
 ##Dependencies for Colormap part
 ###Convert *color2gray.m* : [https://es.mathworks.com/matlabcentral/fileexchange/8214-gray-image-to-color-image-conversion]
-##Dependencies for Fuzzy c-means part
-###
+## Dependencies for Fuzzy c-means part
+### Install License Image Processing Toolbox
+### Add this function : [initfcm.m](https://stackoverflow.com/questions/21083197/how-to-generate-fixed-cluster-of-fuzzy-c-mean-in-matlab)

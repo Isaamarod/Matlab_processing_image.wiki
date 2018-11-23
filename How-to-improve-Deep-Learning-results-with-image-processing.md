@@ -16,7 +16,7 @@ It's important because in some functions in matlab you'll have to convert your i
 ![image_info_github](https://user-images.githubusercontent.com/35488726/48940049-956bf780-ef16-11e8-9791-434c1f185506.JPG)
 
 
-## Dependencies for code in general add to your path
+## Code general dependencies in your path to add 
 Download *export_fig.m* : [export_fig.m](https://github.com/altmany/export_fig)
 
 ###  **Dependencies for Colormap part**

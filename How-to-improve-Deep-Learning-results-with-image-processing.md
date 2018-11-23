@@ -41,5 +41,6 @@ Important code observations:
  * cluster=5
 ![fuzzy_cluster5_colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48945086-5dba7b00-ef29-11e8-8ffb-03155f00f799.jpg)
  * cluster=2
+![fuzzy_cluster2_colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48945195-bc7ff480-ef29-11e8-8e10-3174bd221b81.jpg)
 
 

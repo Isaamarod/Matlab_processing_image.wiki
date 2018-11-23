@@ -35,6 +35,7 @@ Important code observations:
  * cluster=9
 ![fuzzy_cluster9_colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48944691-141d6080-ef28-11e8-97fb-0b057054603a.jpg)
  * cluster=8
+![fuzzy_cluster8_colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48944774-6494be00-ef28-11e8-92c5-8dd23392c44e.jpg)
  * cluster=7
  * cluster=5
  * cluster=2

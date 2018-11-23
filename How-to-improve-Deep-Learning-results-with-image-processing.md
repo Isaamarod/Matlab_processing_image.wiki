@@ -25,5 +25,7 @@ Convert *color2gray.m*: [color2gray.m](https://es.mathworks.com/matlabcentral/fi
 ![colomap_blur_20_rbg_-100_test_con-018](https://user-images.githubusercontent.com/35488726/48941280-2e047680-ef1b-11e8-8e58-17d0e785f2e4.jpg)
 
 ### **Dependencies for Fuzzy c-means part**
+Repository: [Fuzzy c-means](https://es.mathworks.com/matlabcentral/fileexchange/66181-image-segmentation-using-fast-fuzzy-c-means-clusering)
+
 Install License Image Processing Toolbox
 Add this function : [initfcm.m](https://stackoverflow.com/questions/21083197/how-to-generate-fixed-cluster-of-fuzzy-c-mean-in-matlab)
